@@ -1,0 +1,21 @@
+{
+  "name": "bible-verse-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pour versets bibliques quotidiens",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  },
+  "engines": {
+    "node": ">=16.x"
+  }
+}
+```
+
+**3️⃣ `.gitignore`** (créez ce fichier) :
+```
+node_modules/
+.env
